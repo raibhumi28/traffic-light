@@ -1,0 +1,38 @@
+.trafficLight{
+    border: 5px solid black;
+     width: fit-content;
+     height: fit-content;
+     margin-top: 150px;
+     margin-left: auto;
+     margin-right: auto;
+}
+
+
+
+
+
+
+.light{
+    width: 40px;
+    height: 40px;
+}
+
+#red{
+    background-color: red;
+    border-radius: 50%;
+    border: 5px solid black;
+    opacity: 0.5;
+}
+#yellow{
+    background-color: yellow;
+     border-radius: 50%;
+      border: 5px solid black;
+      opacity: 0.5;
+}
+
+#green{
+    background-color: green;
+     border-radius: 50%;
+      border: 5px solid black;
+    opacity: 0.5;
+}
